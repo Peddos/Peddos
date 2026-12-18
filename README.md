@@ -16,7 +16,7 @@
 - 🚀 **Currently building:** Robust web applications and autonomous AI agent frameworks.
 - 🌱 **Expanding my stack in:** React, Node.js, and advanced cloud orchestration.
 - 💡 **Interests:** Data-driven supply chain optimization, tech startups, SaaS integration, and applying the SCID framework to organizational logic.
-- 💼 **Portfolio:** Check out my latest projects at [peddos.github.io/my-portfolio](https://peddos.github.io/my-portfolio/)
+- 💼 **Portfolio:** Check out my latest projects at [](https://my-portfolio-rho-lime-16.vercel.app/)
 - 📝 **Writing:** I regularly share technical insights and articles on [LinkedIn](https://www.linkedin.com/in/john-maina-910990403?) and [Medium](https://medium.com/@njogujohn589).
 - 💬 **Ask me about:** Django, Systems Architecture, API Integration, and scaling startup ideas.
 - 📫 **Reach me at:** [njogujohn589@gmail.com](mailto:njogujohn589@gmail.com)
